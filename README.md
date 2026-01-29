@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Khin Sakphearoth (@SakPhearoth)  
-- 🌱 I just finished a full-stack web development course and currently looking for an opportunity where I can apply my skills
+- 🌱 I'm currently a student of Korea Software HRD Center 
 - 📫 You can reach me at:  
    - Sakphearothkhin@gmail.com  
    - [Telegram](https://t.me/Sakphearoth_Khin)
