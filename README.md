@@ -1,10 +1,10 @@
 - 👋 Hi, I’m Khin Sakphearoth (@SakPhearoth)  
-- 🌱 I'm currently a student of Korea Software HRD Center 
+- 🌱 I just graduated from Korea Software HRD Center 
 - 📫 You can reach me at:  
    - Sakphearothkhin@gmail.com  
    - [Telegram](https://t.me/Sakphearoth_Khin)
 - 🌐 My portfolio:
-   - https://khin-sakphearoth-portfolio.vercel.app/
+   - https://phearoth-portfolio.vercel.app/
      
    **Thanks for visiting my profile!** 😊
 
